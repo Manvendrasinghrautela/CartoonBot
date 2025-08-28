@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    padding: 20px;
+}
+
+.chat-container {
+    max-width: 600px;
+    margin: auto;
+    border: 2px solid #aaa;
+    border-radius: 10px;
+    background: #fff;
+    padding: 20px;
+}
+
+#chat-box {
+    height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #eff6fc;
+}
+
+.Kid {
+    color: blue;
+    margin: 5px 0;
+}
+
+.CartoonBot {
+    color: green;
+    margin: 5px 0;
+}
+
+input[type="text"], select {
+    width: 75%;
+    padding: 10px;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 1em;
+    cursor: pointer;
+}
